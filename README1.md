@@ -20,3 +20,9 @@ Reflexión 3 para README
 Puedes escribir algo como:
 
 Antes de aplicar LSP, VehicleManager dependía de verificaciones mediante instanceof, obligando a modificar su lógica cada vez que se incorporaba un nuevo tipo de vehículo. Después de introducir la abstracción Vehicle, cualquier nueva implementación puede sustituirse sin afectar el comportamiento del gestor. Por ejemplo, la incorporación de un dron requeriría únicamente crear una nueva clase que implemente el contrato existente.
+
+Reflexión 4 para README
+
+Puedes escribir algo como:
+
+Antes de aplicar ISP, las aves dependían de una interfaz demasiado amplia que obligaba a implementar comportamientos inexistentes, generando excepciones en tiempo de ejecución. Después de segregar las interfaces en capacidades específicas, cada especie implementa únicamente las acciones que realmente puede realizar, logrando un diseño más coherente y flexible.
