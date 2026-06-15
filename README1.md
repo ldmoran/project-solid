@@ -26,3 +26,10 @@ Reflexión 4 para README
 Puedes escribir algo como:
 
 Antes de aplicar ISP, las aves dependían de una interfaz demasiado amplia que obligaba a implementar comportamientos inexistentes, generando excepciones en tiempo de ejecución. Después de segregar las interfaces en capacidades específicas, cada especie implementa únicamente las acciones que realmente puede realizar, logrando un diseño más coherente y flexible.
+
+
+Reflexión 5 para README
+
+Puedes escribir algo como:
+
+Antes de aplicar DIP, PostService dependía directamente de LocalDatabaseService, dificultando la sustitución de proveedores de datos y las pruebas unitarias. Después de introducir la abstracción DatabaseService e inyectar la dependencia mediante el constructor, el servicio puede trabajar con implementaciones reales o simuladas sin necesidad de modificar su código interno.
