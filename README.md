@@ -1,18 +1,3 @@
-# Proyecto para practicar
-
-Este es un proyecto de Vanilla TypeScript en Vite, para trabajar los ejercicios sobre Principios SOLID y CleanCode.
-
-Clonar o descargar el proyecto y luego:
-
-```
-npm install
-```
-
-Para ejecutar el proyecto, simplemente ejecuten
-```
-npm run dev
-```
-
 # Proyecto Integrador: SOLID & Arquitectura Limpia
 # Nombre: David Moran
 ## SRP - Principio de Responsabilidad Única
@@ -20,7 +5,7 @@ npm run dev
 ### Reflexión
 
 Antes de aplicar SRP, ProductBloc gestionaba tanto el inventario como las notificaciones. Si se decidía cambiar el mecanismo de comunicación de correo electrónico a WhatsApp, era necesario modificar la misma clase encargada de los productos. Después de separar NotificationService, la lógica de productos permanece estable y solo el servicio de notificaciones necesita cambios, reduciendo el acoplamiento.
-
+Esto facilita la evolución del sistema de la reserva, ya que nuevas formas de comunicación con los visitantes pueden incorporarse sin afectar la gestión del inventario de souvenirs.
 ---
 
 ## OCP - Principio Abierto/Cerrado
@@ -52,3 +37,10 @@ La interfaz Bird obligaba a todas las aves a implementar comportamientos que no 
 ### Reflexión
 
 PostService dependía directamente de LocalDatabaseService, dificultando la sustitución del proveedor de datos y la realización de pruebas unitarias. Al introducir la abstracción DatabaseService e inyectar la dependencia mediante el constructor, el servicio puede trabajar con implementaciones reales o simuladas sin modificar su código interno.
+
+## Ejecución del proyecto
+
+```bash
+npm install
+npm run dev
+```
